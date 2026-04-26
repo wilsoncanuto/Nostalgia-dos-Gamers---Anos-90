@@ -1,0 +1,167 @@
+/* =========================
+   CONFIGURAÇÃO GERAL DA PÁGINA
+========================= */
+
+body{
+background:#000;            /* Fundo preto estilo arcade */
+color:#e5d3b3;              /* Cor bege retro para textos */
+overflow-x:hidden;          /* Impede rolagem horizontal */
+}
+
+
+/* =========================
+   EFEITO DE TEXTURA / GRÃO
+========================= */
+
+.grainy-bg{
+position:relative;
+}
+
+.grainy-bg::before{
+content:"";
+position:fixed;
+inset:0;                    /* ocupa tela inteira */
+opacity:.05;                /* transparência do ruído */
+pointer-events:none;        /* não bloqueia cliques */
+
+background-image:url(
+https://lh3.googleusercontent.com/aida-public/AB6AXuBFpoNQQ1E7Zj2PIikhh9amN5eWxij-twsf9UVckrXbkShhz3iYP9sOoCdoGdN0m-zoQsd0vTPSH9VLLnDyMUe8moZZs__pJGeC9sC6T5FIzIkYub0TaGJ1FkpzUo9yNNgSgB49R_uDd2_dpY0IRefroi50j4CEUpsd9otRvbZqK_sJ9vaTa4HfS_syTye3zRpcTZvGNTvV2CtyjYl2HeMGZaXG2MM00quEKisV6SM2ZxruD2hM84JOaYBzEqYCQ9f678s6JH6UxByF
+);
+
+z-index:50;
+}
+
+
+/* =========================
+   BORDA ESTILO CARTUCHO RETRO
+========================= */
+
+.retro-border{
+
+border:4px solid #4a3728;   /* moldura marrom */
+
+box-shadow:
+8px 8px 0 #1a110a;         /* sombra estilo bloco 8-bit */
+
+}
+
+
+/* =========================
+   TÍTULO ESTILO ADESIVO
+========================= */
+
+.sticker-heading{
+
+text-shadow:
+2px 2px #000;              /* sombra tipo adesivo */
+
+transform:
+rotate(-1deg);              /* leve inclinação */
+
+}
+
+
+/* =========================
+   PAPEL DE CADERNO
+========================= */
+
+.notebook-paper{
+
+background:#fffef0;         /* papel amarelado */
+
+background-image:
+linear-gradient(
+#e1e1e1 1px,
+transparent 1px
+);
+
+background-size:
+100% 1.5rem;               /* linhas do caderno */
+
+border-left:
+2px solid #f99;            /* margem vermelha */
+
+}
+
+
+/* =========================
+   FUNDO LABIRINTO PAC-MAN
+========================= */
+
+#maze-container{
+
+position:fixed;
+inset:0;
+z-index:-1;
+
+background:#0a0a1a;        /* fundo azul escuro */
+
+overflow:hidden;
+
+}
+
+
+/* Grade do labirinto */
+
+#maze-bg{
+
+position:absolute;
+inset:0;
+
+opacity:.15;
+
+background-image:
+
+linear-gradient(
+to right,
+#1e3a8a 1px,
+transparent 1px
+),
+
+linear-gradient(
+to bottom,
+#1e3a8a 1px,
+transparent 1px
+),
+
+radial-gradient(
+circle at 10px 10px,
+#facc15 1px,
+transparent 1px
+);
+
+background-size:40px 40px;
+
+}
+
+
+/* =========================
+   VINHETA ESCURA NAS BORDAS
+========================= */
+
+.maze-overlay{
+
+position:absolute;
+inset:0;
+
+background:
+radial-gradient(
+circle at center,
+transparent 0%,
+#2b1d16 90%
+);
+
+}
+
+
+/* =========================
+   CANVAS PIXEL ART
+========================= */
+
+#maze-canvas{
+
+image-rendering:pixelated;
+/* força visual quadradinho 8-bit */
+
+}
+

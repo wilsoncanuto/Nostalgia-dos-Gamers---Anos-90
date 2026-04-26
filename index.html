@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nostalgia dos Gamers - Anos 90</title>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<script>
+tailwind.config = {
+theme:{
+extend:{
+colors:{
+'retro-brown':'#2b1d16',
+'retro-paper':'#e5d3b3',
+'retro-red':'#8b261b',
+'retro-green':'#2d4d2e',
+'retro-yellow':'#d4a017'
+},
+fontFamily:{
+pixel:['"Press Start 2P"', 'cursive'],
+retro:['Courier New','monospace'],
+marker:['"Permanent Marker"', 'cursive'],
+elite:['"Special Elite"', 'cursive']
+}
+}
+}
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="grainy-bg font-sans">
+
+<div id="maze-container">
+<div id="maze-bg"></div>
+<canvas id="maze-canvas"></canvas>
+<div class="maze-overlay"></div>
+</div>
+
+<main class="max-w-md mx-auto min-h-screen flex flex-col gap-8 pb-12 px-4 pt-6 relative z-10">
+
+<section class="flex flex-col items-center">
+<div class="relative w-full overflow-hidden rounded-lg retro-border bg-stone-800 mb-6">
+
+<img src="IMG/logo.png" class="w-full h-auto grayscale-[20%] sepia-[20%] contrast-110" alt="Nostalgia dos Gamers">
+
+<div class="absolute bottom-0 left-0 right-0 bg-black/60 p-2">
+<p class="text-[10px] text-center font-retro italic text-retro-paper">
+"Tomou gol! Passa o controle!"
+</p>
+</div>
+
+</div>
+
+<header class="text-center space-y-2">
+<h1 class="text-3xl font-black text-retro-yellow uppercase sticker-heading font-marker">
+Nostalgia dos Gamers
+</h1>
+
+<p class="text-sm font-retro text-retro-paper/80 italic">
+A Época de Ouro das Locadoras
+</p>
+</header>
+
+</section>
+
+<section class="bg-retro-paper text-retro-brown p-6 rounded shadow-inner border-2 border-dashed border-retro-brown/30 relative">
+
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-retro-red text-white px-4 py-1 font-bold text-xs rotate-1">
+ATENÇÃO!
+</div>
+
+<ul class="mt-2 space-y-1 font-bold italic font-elite">
+<li>- BATER NO CONTROLE: NÃO PODE</li>
+<li>- MEXER NO VÍDEO: PROIBIDO</li>
+<li>- TOMAR REFRI SEM PAGAR: NEM PENSE</li>
+<li class="text-right text-xs mt-2">— O DONO</li>
+</ul>
+
+</section>
+
+<section class="space-y-4">
+
+<h2 class="text-xl font-bold flex items-center gap-2 border-b-2 border-retro-red pb-1">
+<span class="bg-retro-red px-2 py-1 text-white text-xs">NEW!</span>
+Dicas & Truques
+</h2>
+
+<div class="grid gap-4">
+
+<article class="bg-retro-green/20 border-l-4 border-retro-green p-4 flex gap-4">
+<div class="text-3xl">⚽</div>
+<div>
+<h3 class="font-bold text-retro-yellow uppercase text-sm">
+International Superstar Soccer
+</h3>
+<p class="text-xs mt-1">
+Para jogar com o juiz cachorro: Cima, Cima, Baixo, Baixo, Esquerda, Direita, Esquerda, Direita, B, A na tela de título.
+</p>
+</div>
+</article>
+
+<article class="bg-retro-red/20 border-l-4 border-retro-red p-4 flex gap-4">
+<div class="text-3xl">🥊</div>
+<div>
+<h3 class="font-bold text-retro-yellow uppercase text-sm">
+Street Fighter II
+</h3>
+<p class="text-xs mt-1">
+Quer soltar um Hadouken perfeito? O segredo está no polegar deslizando suave no D-pad. Não force o controle!
+</p>
+</div>
+</article>
+
+<article class="bg-stone-700/40 border-l-4 border-stone-500 p-4 flex gap-4">
+<div class="text-3xl">🔌</div>
+<div>
+<h3 class="font-bold text-retro-yellow uppercase text-sm">
+Manutenção de Cartucho
+</h3>
+<p class="text-xs mt-1">
+O jogo não pegou? Assopre o cartucho com vontade, mas cuidado com a umidade! Se persistir, limpe com uma borracha.    
+</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section>
+<div class="notebook-paper p-8 shadow-2xl rounded-sm rotate-1">
+
+<h2 class="text-retro-brown font-bold text-xl mb-4 underline font-marker">
+Chamar pro X1:
+</h2>
+<ul class="space-y-2 text-retro-brown font-bold font-elite">
+<li class="flex justify-between border-b border-gray-300">
+<span>1. Juninho</span>
+<span class="text-blue-600">★ 1º Lugar</span>
+</li>
+<li class="flex justify-between border-b border-gray-300">
+<span>2. Thiago </span>
+<span class="text-gray-400">Viciado</span>
+</li>
+<li class="flex justify-between border-b border-gray-300">
+<span>3. Marcão</span>
+<span class="text-gray-400">Noob</span>
+</li>
+<li class="flex justify-between border-b border-gray-300">
+<span>4. Zé do Gás</span>
+<span class="text-gray-400">Apelão</span>
+</li>
+</ul>
+<div class="mt-6 text-[10px] text-gray-500 italic text-right">
+Última atualização: Sábado à tarde 25/04/1998
+</div>
+
+</section>
+
+<footer class="mt-12 text-center space-y-4">
+
+<div class="flex justify-center gap-4">
+<div class="w-8 h-8 rounded-full bg-retro-yellow flex items-center justify-center">
+1P
+</div>
+
+<div class="w-8 h-8 rounded-full bg-retro-red opacity-50 flex items-center justify-center">
+2P
+</div>
+</div>
+
+<p class="text-[10px] font-retro opacity-60">
+
+1998 PROMOBYTE PLAY™
+Retro Gaming Culture Since 1998
+
+</p>
+
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
